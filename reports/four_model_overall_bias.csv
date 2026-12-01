@@ -1,0 +1,5 @@
+model,Mean_Bias,Mean_Absolute_Error,Overpredictions,Underpredictions
+Naive,-1854.05,3809.9,44,76
+Random Forest,-42.78494297258708,2897.2352147044207,62,58
+SARIMA,1592.617847702057,2692.3943536886995,80,40
+Seasonal Naive,-391.9166666666667,2418.15,57,63

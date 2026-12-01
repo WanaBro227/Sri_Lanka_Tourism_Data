@@ -1,0 +1,5 @@
+model,countries_won
+Seasonal Naive,5
+Random Forest,3
+SARIMA,1
+Naive,1

@@ -1,0 +1,4 @@
+model,number_of_countries
+Seasonal Naive,7
+SARIMA,2
+Naive,1

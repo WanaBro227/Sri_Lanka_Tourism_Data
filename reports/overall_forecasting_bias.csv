@@ -1,0 +1,4 @@
+model,mean_bias,mean_absolute_bias,overpredictions,underpredictions,exact_predictions
+Naive,-1854.05,3809.9,44,76,0
+Seasonal Naive,-391.9166666666667,2418.15,57,63,0
+SARIMA,1592.6178477020565,2692.3943536886995,80,40,0
