@@ -190,26 +190,26 @@ The following visualizations are available in `reports/figures/`:
 
 ```text
 Sri_Lanka_Tourism_Data/
-â”‚
-â”œâ”€â”€ data/
-â”‚   â”œâ”€â”€ raw/                 # Original SLTDA Excel workbooks
-â”‚   â””â”€â”€ processed/           # Cleaned datasets and forecasting outputs
-â”‚
-â”œâ”€â”€ docs/                    # Dataset inspection documentation
-â”‚
-â”œâ”€â”€ reports/
-â”‚   â”œâ”€â”€ figures/             # EDA and forecasting visualizations
-â”‚   â””â”€â”€ tables/              # Reserved for report tables
-â”‚
-â”œâ”€â”€ scripts/
-â”‚   â”œâ”€â”€ data_preparation/    # Data cleaning and standardization
-â”‚   â”œâ”€â”€ exploratory_analysis/# Exploratory data analysis
-â”‚   â”œâ”€â”€ forecasting/         # Forecasting model development
-â”‚   â””â”€â”€ evaluation/          # Model comparison and error analysis
-â”‚
-â”œâ”€â”€ .gitignore
-â”œâ”€â”€ README.md
-â””â”€â”€ requirements.txt
+│
+├── data/
+│   ├── raw/                  # Original SLTDA Excel workbooks
+│   └── processed/            # Cleaned datasets and forecasting outputs
+│
+├── docs/                     # Dataset inspection documentation
+│
+├── reports/
+│   ├── figures/              # EDA and forecasting visualizations
+│   └── tables/               # Reserved for report tables
+│
+├── scripts/
+│   ├── data_preparation/     # Data cleaning and standardization
+│   ├── exploratory_analysis/ # Exploratory data analysis
+│   ├── forecasting/          # Forecasting model development
+│   └── evaluation/           # Model comparison and error analysis
+│
+├── .gitignore
+├── README.md
+└── requirements.txt
 ```
 
 ## Installation and Usage
